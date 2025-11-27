@@ -1,0 +1,12 @@
+syntax = "proto2";
+
+package sensor;
+message Time {
+	required uint64 epoch = 1;
+}
+message sensorReading{
+	required float temperature =1;
+	required string publisher_id =2;
+	required Time timestamp =3;
+}
+
